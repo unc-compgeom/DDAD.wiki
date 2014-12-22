@@ -1,7 +1,47 @@
 This page covers how to add new geometric types to the DDAD workbench.
 
 1. Create a new header and implementation file under the geometry library folder. See [[folder structure]]. File names are in lower case with underscores between words (e.g. `geometry/my_geometric_type.h`.) Smaller, closely related items should be placed in the same file to avoid proliferation of tiny fragment files (e.g. polyline and polygon types are both placed into files named `polygon.h/polygon.cpp`.) See the [[coding guidelines]] for more detail on naming conventions.
-1. Define the interface of your new geometric type. You may use the template provided below. Importantly, you must inherit from `Visual::Geometry`.
+1. Define the interface of your new geometric type. You may use the template provided below or look to existing geometric types for guidance. Importantly, you must inherit from `Visual::Geometry`.
+
+    ```C++
+    /*
+     * This file is part of DDAD.
+     *
+     * DDAD is free software: you can redistribute it and/or modify it under
+     * the terms of the GNU General Public License as published by the Free
+     * Software Foundation, either version 3 of the License, or (at your option)
+     * any later version.
+     *
+     * DDAD is distributed in the hope that it will be useful, but WITHOUT
+     * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+     * FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for
+     * more details. You should have received a copy of the GNU General Public
+     * License along with DDAD. If not, see <http://www.gnu.org/licenses/>.
+     */
+
+    /*!
+     * @brief Short, high-level description of your type.
+     */
+
+    #ifndef GE_MY_GEOMETRIC_TYPE_H
+    #define GE_MY_GEOMETRIC_TYPE_H
+
+    #include "common.h"
+    #include "visual.h"
+
+    namespace DDAD {
+
+    class MyGeometricType : public Visual::Geometry {
+    public:
+        MyGeometricType();
+        MyGeometricType(const MyGeometricType& copy);
+        ~MyGeometricType();
+    }
+
+    } // namespace DDAD
+
+    #endif // GE_MY_GEOMETRIC_TYPE_H
+    ```
 1. Provide implementations of the default constructor, copy constructor, and destructor. The copy constructor is important to implement if you plan on returning a copy of your type out of functions, e.g. `Melkman` returns a `Polygon_2r`. In this case, you may experience double-destruction of your visualization primitives if you have not implemented the copy constructor.
 1. Implement your geometric type as you normally would.
 1. Augment methods on the type with visual signals to reflect the state of the object. For example, adding a point to a polyline looks like:
