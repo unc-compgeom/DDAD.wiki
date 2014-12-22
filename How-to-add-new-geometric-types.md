@@ -4,7 +4,7 @@ This page covers how to add new geometric types to the DDAD workbench.
 1. Define the interface of your new geometric type. You may use the template provided below or look to existing geometric types for guidance. Importantly, you must inherit from `Visual::Geometry`. Some things you should notice about the template:
   * All files start with the [[license]]. 
   * Next is a short one-liner describing the file that uses the Doxygen tag `@brief`. 
-  * All header files use include guards. Include guards in the geometry project are prefixed with `GE_` and workbench include guards are prefixed with `WB_`. Next, add the name of your file in uppercase. All guards end with `_H`. 
+  * All header files use [include guards](http://en.wikipedia.org/wiki/Include_guard). Include guards in the geometry project are prefixed with `GE_` and workbench include guards are prefixed with `WB_`. Next, add the name of your file in uppercase. All guards end with `_H`. 
   * All files include `common.h` which includes system utilities and logging. Visual types include `visual.h` which defines the visual geometry interfaces.
 
   ```C++
