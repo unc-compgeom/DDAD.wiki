@@ -6,6 +6,11 @@ This page covers how to add new geometric types to the DDAD workbench.
   * Next is a short one-liner describing the file that uses the Doxygen tag `@brief`. 
   * All header files use [include guards](http://en.wikipedia.org/wiki/Include_guard). Include guards in the geometry project are prefixed with `GE_` and workbench include guards are prefixed with `WB_`. Next, add the name of your file in uppercase. All guards end with `_H`. 
   * All files include `common.h` which includes system utilities and logging. Visual types include `visual.h` which defines the visual geometry interfaces.
+  * Geometric types are suffixed with their dimension and the underlying arithmetic type. For example:
+     * `2f` = 2 dimensional single-precision floating-point
+     * `2d` = 2 dimensional double-precision floating-point
+     * `2i` = 2 dimensional integer
+     * `3r` = 3 dimensional rational
 
   ```C++
   /*
@@ -35,11 +40,11 @@ This page covers how to add new geometric types to the DDAD workbench.
 
   namespace DDAD {
 
-  class MyGeometricType : public Visual::Geometry {
+  class MyGeometricType_2r : public Visual::Geometry {
   public:
-      MyGeometricType();
-      MyGeometricType(const MyGeometricType& copy);
-      ~MyGeometricType();
+      MyGeometricType_2r();
+      MyGeometricType_2r(const MyGeometricType& copy);
+      ~MyGeometricType_2r();
   }
 
   } // namespace DDAD
