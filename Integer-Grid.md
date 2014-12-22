@@ -1,0 +1,1 @@
+The integer grid provides a visual representation of a lattice.
