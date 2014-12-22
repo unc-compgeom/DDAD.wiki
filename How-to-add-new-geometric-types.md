@@ -7,45 +7,45 @@ This page covers how to add new geometric types to the DDAD workbench.
   * All header files use include guards. Include guards in the geometry project are prefixed with `GE_` and workbench include guards are prefixed with `WB_`. Next, add the name of your file in uppercase. All guards end with `_H`. 
   * All files include `common.h` which includes system utilities and logging. Visual types include `visual.h` which defines the visual geometry interfaces.
 
-    ```C++
-    /*
-     * This file is part of DDAD.
-     *
-     * DDAD is free software: you can redistribute it and/or modify it under
-     * the terms of the GNU General Public License as published by the Free
-     * Software Foundation, either version 3 of the License, or (at your option)
-     * any later version.
-     *
-     * DDAD is distributed in the hope that it will be useful, but WITHOUT
-     * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
-     * FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for
-     * more details. You should have received a copy of the GNU General Public
-     * License along with DDAD. If not, see <http://www.gnu.org/licenses/>.
-     */
+  ```C++
+  /*
+   * This file is part of DDAD.
+   *
+   * DDAD is free software: you can redistribute it and/or modify it under
+   * the terms of the GNU General Public License as published by the Free
+   * Software Foundation, either version 3 of the License, or (at your option)
+   * any later version.
+   *
+   * DDAD is distributed in the hope that it will be useful, but WITHOUT
+   * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+   * FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for
+   * more details. You should have received a copy of the GNU General Public
+   * License along with DDAD. If not, see <http://www.gnu.org/licenses/>.
+   */
 
-    /*!
-     * @brief Short, high-level description of your file.
-     */
+  /*!
+   * @brief Short, high-level description of your file.
+   */
+ 
+  #ifndef GE_MY_GEOMETRIC_TYPE_H
+  #define GE_MY_GEOMETRIC_TYPE_H
+ 
+  #include "common.h"
+  #include "visual.h"
 
-    #ifndef GE_MY_GEOMETRIC_TYPE_H
-    #define GE_MY_GEOMETRIC_TYPE_H
+  namespace DDAD {
 
-    #include "common.h"
-    #include "visual.h"
+  class MyGeometricType : public Visual::Geometry {
+  public:
+      MyGeometricType();
+      MyGeometricType(const MyGeometricType& copy);
+      ~MyGeometricType();
+  }
 
-    namespace DDAD {
+  } // namespace DDAD
 
-    class MyGeometricType : public Visual::Geometry {
-    public:
-        MyGeometricType();
-        MyGeometricType(const MyGeometricType& copy);
-        ~MyGeometricType();
-    }
-
-    } // namespace DDAD
-
-    #endif // GE_MY_GEOMETRIC_TYPE_H
-    ```
+  #endif // GE_MY_GEOMETRIC_TYPE_H
+  ```
 1. Provide implementations of the default constructor, copy constructor, and destructor. The copy constructor is important to implement if you plan on returning a copy of your type out of functions, e.g. `Melkman` returns a `Polygon_2r`. In this case, you may experience double-destruction of your visualization primitives if you have not implemented the copy constructor.
 1. Implement your geometric type as you normally would.
 1. Augment methods on the type with visual signals to reflect the state of the object. For example, adding a point to a polyline looks like:
