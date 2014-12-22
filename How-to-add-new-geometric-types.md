@@ -49,6 +49,7 @@ This page covers how to add new geometric types to the DDAD workbench.
 1. Provide implementations of the default constructor, copy constructor, and destructor. The copy constructor is important to implement if you plan on returning a copy of your type out of functions, e.g. `Melkman` returns a `Polygon_2r`. In this case, you may experience double-destruction of your visualization primitives if you have not implemented the copy constructor.
 1. Implement your geometric type as you normally would.
 1. Augment methods on the type with visual signals to reflect the state of the object. For example, adding a point to a polyline looks like:
+
     ```C++
     void Polyline_2r::push_back(SharedPoint_2r v) {
         vertices_.push_back(v);
@@ -62,3 +63,37 @@ This page covers how to add new geometric types to the DDAD workbench.
         }
     }
     ```
+
+1. Define a scene object type in `workbench/scene.h` that corresponds to your geometric type. You may use the following template:
+
+  ```C++
+  class SceneMyGeometricType_2 : public ISceneObject, public Visual::Geometry {
+  public:
+      SceneMyGeometricType_2() {
+          model_my_geometric_type_.AddObserver(this);
+      }
+
+      ~SceneMyGeometricType_2() {}
+
+      void Select() override {}
+      void Deselect() override {}
+      Intersection::Ray_3rSceneObject intersect(const Ray_3r &ray) override {}
+      void UpdateColor(const QColor &color) override {}
+      SceneObjectType scene_object_type() const override {
+          return SceneObjectType::POLYLINE_2;
+      }
+      const QString& name() const override {
+          return name_;
+      }
+      void set_name(const QString &name) override {
+          name_ = name;
+      }
+      const MyGeometricType_2r& model_my_geometric_type() const {
+          return model_my_geometric_type_;
+      }
+
+  private:
+      MyGeometricType_2r model_my_geometric_type_;
+      QString name_;
+  };
+  ```
