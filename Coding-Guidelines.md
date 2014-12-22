@@ -5,6 +5,7 @@ Many organizations and individuals have taken the time to author style guideline
 Some highlights:
 
 * Strictly adhere to 80-char line widths.
+* Use lowercase, underscore separated variable names instead of camelCase.
 * Private member variables should be suffixed with an underscore: `my_member_var_`.
 
 Some important additions or exceptions:
