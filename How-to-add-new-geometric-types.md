@@ -3,7 +3,7 @@ This page covers how to add new geometric types to the DDAD workbench.
 1. Create a new header and implementation file under the geometry library folder. See [[folder structure]]. File names are in lower case with underscores between words (e.g. `geometry/my_geometric_type.h`.) Smaller, closely related items should be placed in the same file to avoid proliferation of tiny fragment files (e.g. polyline and polygon types are both placed into files named `polygon.h/polygon.cpp`.) See the [[coding guidelines]] for more detail on naming conventions.
 1. Define the interface of your new geometric type. You may use the template provided below or look to existing geometric types for guidance. Importantly, you must inherit from `Visual::Geometry`. Some things you should notice about the template:
   * All files start with the [[license]]. 
-  * Next is a short one-liner describing the file that uses the Doxygen tag `@brief`. 
+  * Next is a short one-liner describing the file that uses the [Doxygen](http://www.stack.nl/~dimitri/doxygen/) tag `@brief`. 
   * All header files use [include guards](http://en.wikipedia.org/wiki/Include_guard). Include guards in the geometry project are prefixed with `GE_` and workbench include guards are prefixed with `WB_`. Next, add the name of your file in uppercase. All guards end with `_H`. 
   * All files include `common.h` which includes system utilities and logging. Visual types include `visual.h` which defines the visual geometry interfaces.
   * Geometric types are suffixed with their dimension and the underlying arithmetic type. For example:
