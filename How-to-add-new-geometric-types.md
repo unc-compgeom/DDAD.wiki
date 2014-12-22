@@ -43,7 +43,7 @@ This page covers how to add new geometric types to the DDAD workbench.
   class MyGeometricType_2r : public Visual::Geometry {
   public:
       MyGeometricType_2r();
-      MyGeometricType_2r(const MyGeometricType& copy);
+      MyGeometricType_2r(const MyGeometricType_2r& copy);
       ~MyGeometricType_2r();
   }
 
