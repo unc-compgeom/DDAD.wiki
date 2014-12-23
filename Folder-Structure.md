@@ -1,4 +1,4 @@
-Files are laid out into several high-level folders:
+Files are laid out according to the following hierarchy.
 
 * `/geometry` - geometry library, includes linear algebra, arithmetic, geometric primitives, intersection tests, data structures and algorithms.
 * `/workbench` - workbench system built using Qt. Contains two subfolders:
