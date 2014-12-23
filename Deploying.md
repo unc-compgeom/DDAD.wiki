@@ -9,7 +9,7 @@ This guide makes no assumptions about what is already installed on their machine
 
 ##### Test Setup
 
-I'm using VMWare in order to test each zip file I make to see if it will run on a clean install of Windows 7 x64 Home Premium.
+Use VMWare in order to test each zip file you make to see if it will run on a clean install of Windows 7 x64 Home Premium.
 
 ##### Create the Zip
 
@@ -32,7 +32,7 @@ It turns out that Qt packages the appropriate redistributable installer with its
 
 ##### Final Process for End Users
 
-After uploading the zipped installation folder and the corresponding redistributable provided by Qt, the installation process on the VMWare Windows 7 x64 machine looked like the following.
+After uploading the zipped installation folder and the corresponding redistributable provided by Qt, the installation process on the VMWare Windows 7 x64 machine looks like the following.
 
 1. Download vcredist_sp1_x86.exe.
 1. Run the installer, using all default settings.
