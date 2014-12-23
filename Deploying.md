@@ -25,10 +25,11 @@ These instructions use absolute paths; please substitute your own as appropriate
 
 ##### Finding the Right Redistributable
 
-Qt packages an appropriate redistributable installer with itself. Instead of hunting around for it on the internet, just use theirs.
+Qt packages an appropriate redistributable installer with itself. Instead of hunting around for it on the internet, we can provide users with Qt's to install. 
 
 * Go into C:\Qt\Qt5.1.1\vcredist
 * You should see something like vcredist_sp1_x86.exe.
+* Provide this file for users to install, as a separate download.
 
 ##### Final Process for End Users
 
