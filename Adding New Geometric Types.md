@@ -6,11 +6,7 @@ This page covers how to add new geometric types to the DDAD workbench.
   * Next is a short one-liner describing the file that uses the [Doxygen](http://www.stack.nl/~dimitri/doxygen/) tag `@brief`. 
   * All header files use [include guards](http://en.wikipedia.org/wiki/Include_guard). Include guards in the geometry project are prefixed with `GE_` and workbench include guards are prefixed with `WB_`. Next, add the name of your file in uppercase. All guards end with `_H`. 
   * All files include `common.h` which includes system utilities and logging. Visual types include `visual.h` which defines the visual geometry interfaces.
-  * Geometric types are suffixed with their dimension and the underlying arithmetic type. For example:
-     * `2f` = 2 dimensional single-precision floating-point
-     * `2d` = 2 dimensional double-precision floating-point
-     * `2i` = 2 dimensional integer
-     * `3r` = 3 dimensional rational
+  * Geometric types are suffixed with their dimension and the underlying arithmetic type. For example, `_2f` denotes a 2 dimensional object with single-precision floating-point coordinates. See the [[coding guidelines]] for a full suffix listing.
 
   ```C++
   /*
