@@ -45,13 +45,3 @@ Our strategy is to fix dependencies at a particular version and to distribute th
 * We wish to keep the number of dependencies low. Thus, we do not expect to be adding many more beyond MPIR and EasyLogging++.
 * MPIR is a stable project that has existed for many years. Although there is active development and GitHub repository, there are not major feature changes that would significantly change the functionality as far as DDAD is concerned.
 * EasyLogging++ is a single-header library, so updating this dependency is just a matter of downloading one file and copying it into the project.
-
-What does it mean, exactly, to "distribute MPIR"? There are a number of options:
-
-1. Take a snapshot of the source code and include it in `dependencies/mpir`. Do not distribute compiled binaries; require developers to compile them before compiling DDAD.
-
-  |Pros | Cons |
-  |-----|------|
-  ||fd|
-
-1. Compile a snapshot of the source code and include the binaries and necessary header files inside `dependencies/mpir`. Directly reference these binaries in the CMake files; developers are not required to do anything except compile DDAD source code.
