@@ -7,7 +7,7 @@ Windows users should have to perform 4 steps if they want to use the DDAD Workbe
 
 This guide makes no assumptions about what is already installed on their machines. We could use an installer to remove the burden of installing the MSVC package, but keeping deployments to a simple zip file lessens the learning curve for new developers.
 
-## Development Setup and Test Program
+#### Development Setup and Test Program
 
 My development setup is as follows.
 
