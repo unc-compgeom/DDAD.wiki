@@ -12,3 +12,8 @@ Many languages have well-supported dependency management systems: Bower for Java
 
 ##### Our Strategy
 
+Our strategy is to fix dependencies at a particular version and to distribute them inside our source code repository. This way, developers do not have to do anything complicated in order to compile the project. This is justified as follows:
+
+* We wish to keep the number of dependencies low. Thus, we do not expect to be adding many more beyond MPIR and EasyLogging++.
+* MPIR is a stable project that has existed for many years. Although there is active development and GitHub repository, there are not major feature changes that would significantly change the functionality as far as DDAD is concerned.
+* EasyLogging++ is a single-header library, so updating this dependency is just a matter of downloading one file and copying it into the project.
