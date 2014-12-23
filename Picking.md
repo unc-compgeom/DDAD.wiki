@@ -1,1 +1,1 @@
-Picking
+![Picking drawing](http://freemancw.com/junk/picking.jpg)
