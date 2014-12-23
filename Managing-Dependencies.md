@@ -2,7 +2,7 @@ The DDAD library and workbench share two dependencies: [MPIR](http://mpir.org/) 
 
 ##### The Problem
 
-There is currently no standardized way to do dependency management in C++. This is due to a variety of reasons, some of which are outlined in [this](http://stackoverflow.com/questions/14263324/what-is-the-theoretical-reason-for-c-dependency-production-not-being-automated) StackOverflow post. A sampling include:
+Many languages include dependency management systems: Bower for JavaScript, npm for node.js, Maven and Gradle for Java. There is currently no standardized way to do dependency management in C++. This is due to a variety of reasons, some of which are outlined in [this](http://stackoverflow.com/questions/14263324/what-is-the-theoretical-reason-for-c-dependency-production-not-being-automated) StackOverflow post. A sampling include:
 
 > * Implementation differences - C++ is a complicated language, and different implementations have historically varied in how well they support it (how well they can correctly handle various moderate to advanced C++ code). So there's no guarantee that a library could be built in a particular implementation.
 > * Platform differences - Some platforms may not support exceptions. There are different implementations of the standard library, with various pros and cons. Unlike Java's standardized library, Windows and POSIX APIs can be quite different. The filesystem isn't even a part of Standard C++.
