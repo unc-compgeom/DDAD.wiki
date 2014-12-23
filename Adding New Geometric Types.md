@@ -47,9 +47,9 @@ This page covers how to add new geometric types to the DDAD workbench.
 
   #endif // GE_MY_GEOMETRIC_TYPE_H
   ```
-1. Provide implementations of the default constructor, copy constructor, and destructor. The copy constructor is important to implement if you plan on returning a copy of your type out of functions, e.g. `Melkman` returns a `Polygon_2r`. In this case, you may experience double-destruction of your visualization primitives if you have not implemented the copy constructor.
+1. Provide implementations of the default constructor, copy constructor, and destructor. The copy constructor is important to implement if you plan on returning a copy of your type from functions, e.g. `Melkman` returns a `Polygon_2r`. If you have not implemented a copy constructor, you may experience double-destruction of returned visualization primitives.
 1. Implement your geometric type as you normally would.
-1. Augment methods on the type with visual signals to reflect the state of the object. For example, adding a point to a polyline looks like:
+1. Augment the type's methods with visual signals to reflect the state of the object. For example, adding a point to a polyline also registers the point so it can be viewed:
 
     ```C++
     void Polyline_2r::push_back(SharedPoint_2r v) {
