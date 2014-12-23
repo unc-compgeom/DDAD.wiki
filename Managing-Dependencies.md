@@ -22,13 +22,21 @@ Below, we discuss possible solutions to managing dependencies and give pros and 
   | Does not require special initialization after user clones DDAD repository | Increased learning curve: developers must be adept at git in case things go awry |
   | Cross-platform: user is responsible for compiling on their machine | | 
 
-1. Manually take a snapshot of each dependency and copy the source into our repository. This does not involve unusual git commands and there will be no link to the original dependency repository.
+2. Manually take a snapshot of each dependency and copy the source into our repository. This does not involve unusual git commands and there will be no link to the original dependency repository.
 
   | Pros | Cons |
   |-----|------|
   | Low learning curve: anyone can copy over files | Requires user to compile dependencies before compiling DDAD |
   | Does not require special initialization after user clones DDAD repository | Updating dependencies is a manual process |
   | Cross-platform: user is responsible for compiling on their machine | Documenting dependency versions is a manual process | 
+
+3. Manually build a snapshot of each dependency and copy the binaries into our repository. This does not involve unusual git commands and there will be no link to the original dependency repository. If the user is on supported OS's and compiler versions then they do not need to compile dependencies themselves.
+
+  | Pros | Cons |
+  |-----|------|
+  | Low learning curve: anyone can copy over files | Not cross-platform: binaries are tied to specific operating systems and specific compiler versions |
+  | Does not require special initialization after user clones DDAD repository | Updating dependencies is laborious: developers must compile a new snapshot for all OS and compiler version combinations we wish to support |
+  | Users on supported platforms do not need to compile dependencies before compiling DDAD | Documenting dependency versions is a manual process | 
 
 ##### Our Strategy
 
