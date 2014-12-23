@@ -10,6 +10,26 @@ Many languages have well-supported dependency management systems: Bower for Java
 > * Build system differences - Makefiles? (If so, GNU Make, or something else?) Autotools? CMake? Visual Studio project files? Something else?
 > * Historical concerns - Because of C's and C++'s age, popular libraries like zlib predate build systems like Maven by quite a bit. Why should zlib switch to some hypothetical C++ build system when what it's doing works? How can a newer, higher-level library switch to some hypothetical build system if it depends on libraries like zlib?
 
+##### Possible Solutions
+
+Below, we discuss possible solutions to managing dependencies and give pros and cons of each approach.
+
+1. Since MPIR and EasyLogging++ both have officially maintained GitHub repositories, we could use `git subtree` to bring the source code into our repository. Git will maintain a direct link to each repository, and updating each dependency can be accomplished with `git subtree pull`. Atlassian has an in-depth article on how to use `git subtree` [here](http://blogs.atlassian.com/2013/05/alternatives-to-git-submodule-git-subtree/).
+
+  | Pros | Cons |
+  |-----|------|
+  | Makes updating dependencies easy | Requires user to compile dependencies before compiling DDAD |
+  | Does not require special initialization after user clones DDAD repository | Increased learning curve: developers must be adept at git in case things go awry |
+  | Cross-platform: user is responsible for compiling on their machine | | 
+
+1. Manually take a snapshot of each dependency and copy the source into our repository. This does not involve unusual git commands and there will be no link to the original dependency repository.
+
+  | Pros | Cons |
+  |-----|------|
+  | Low learning curve: anyone can copy over files | Requires user to compile dependencies before compiling DDAD |
+  | Does not require special initialization after user clones DDAD repository | Updating dependencies is a manual process |
+  | Cross-platform: user is responsible for compiling on their machine | Documenting dependency versions is a manual process | 
+
 ##### Our Strategy
 
 Our strategy is to fix dependencies at a particular version and to distribute them inside our source code repository. This way, developers do not have to do anything complicated in order to compile the project. This is justified as follows:
@@ -21,4 +41,9 @@ Our strategy is to fix dependencies at a particular version and to distribute th
 What does it mean, exactly, to "distribute MPIR"? There are a number of options:
 
 1. Take a snapshot of the source code and include it in `dependencies/mpir`. Do not distribute compiled binaries; require developers to compile them before compiling DDAD.
+
+  |Pros | Cons |
+  |-----|------|
+  ||fd|
+
 1. Compile a snapshot of the source code and include the binaries and necessary header files inside `dependencies/mpir`. Directly reference these binaries in the CMake files; developers are not required to do anything except compile DDAD source code.
