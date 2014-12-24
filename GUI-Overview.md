@@ -1,10 +1,11 @@
 Graphical User Interface
+
 7 components
 
-1. MENU BAR
-  * 3 high level menus (File, Edit, Help)
-  * File 
-    * currently empty but should contain Saving and Loading files
+MENU BAR
+3 high level menus (File, Edit, Help)
+File 
+currently empty but should contain Saving and Loading files
 reason no functionality exists is due to the difficulty in deciding a general file format while the system undergoes active development
 area for future work
 Edit
