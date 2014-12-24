@@ -4,11 +4,33 @@ Picking is the process of selecting the foremost object in a view that lies unde
 
 ##### Possible Solutions
 
-One solution is coloring each object a unique color, rendering a frame, and using the final pixel color to determine which object to select. OpenGL provides a picking mode that does this. 
-
-Another solution is to generate a 3D world-space ray from the mouse click and intersect this ray with scene objects to determine which object it intersects first. 
+1. Color each object a unique color, render a frame, and use the final pixel color to determine which object to select. OpenGL provides a picking mode that does this. 
+2. Generate a 3D world-space ray from the mouse click and intersect this ray with scene objects to determine which object it intersects first. 
 
 ##### Our Solution
+
+We chose method #2 because it was more straightforward to get working than #1 and probably more efficient. In particular, we take click events from the orthographic and perspective views and convert them into a 3D worldspace ray. We iterate over all [[scene objects]] (there is no hierarchical acceleration structure) and produce `Ray_3rSceneObject` intersection objects. These objects are quite simple:
+
+```C++
+namespace Intersection {
+
+class Ray_3rSceneObject {
+public:
+    Ray_3rSceneObject();
+    Ray_3rSceneObject(bool empty, const rational& time);
+
+    bool empty() const;
+    const rational& time();
+
+private:
+    bool empty_;
+    rational time_;
+};
+
+}
+```
+
+We hill climb over the intersection times to determine which object intersected first.
 
 The `Select` method should usually just highlight the object's edges and vertices with the global selection color (for the moment, methods all just use `Visual::Color::SKYBLUE`, see [this](../issues/3) issue.) Here is an example `Select` implementation from `ScenePolyline_2r`:
 
