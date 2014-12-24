@@ -65,7 +65,7 @@ This page covers how to add new geometric types to the DDAD workbench.
     }
     ```
 
-1. Define a [[scene object]] type in `workbench/scene.h` that corresponds to your geometric type. You may use the following template:
+1. Define a [[scene object|Scene Objects]] type in `workbench/scene.h` that corresponds to your geometric type. You may use the following template:
 
   ```C++
   class SceneMyGeometricType_2 : public ISceneObject, public Visual::Geometry {
