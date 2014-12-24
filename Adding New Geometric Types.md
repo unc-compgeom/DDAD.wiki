@@ -81,7 +81,7 @@ This page covers how to add new geometric types to the DDAD workbench.
       Intersection::Ray_3rSceneObject intersect(const Ray_3r &ray) override {}
       void UpdateColor(const QColor &color) override {}
       SceneObjectType scene_object_type() const override {
-          return SceneObjectType::POLYLINE_2;
+          return SceneObjectType::MY_GEOMETRIC_TYPE_2;
       }
       const QString& name() const override {
           return name_;
@@ -98,3 +98,4 @@ This page covers how to add new geometric types to the DDAD workbench.
       QString name_;
   };
   ```
+1. Implement the `Select`, `Deselect`, and `Intersect` methods so that your object can be selected in the editor. Refer to [[picking]] for more details.
