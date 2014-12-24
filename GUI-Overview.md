@@ -44,7 +44,9 @@ in most CAD systems, you can hold “shift” or “ctrl” to select more objec
 4th button concerns whether or not the user snapped to the integer grid in the orthographic widget
 
 PERSPECTIVE WIDGET (3D rendering w/ camera)
+
 ORTHOGRAPHIC WIDGET (grid)
+
 INTERACTIVE PANEL 
 “Create” tab 
 open by default 
