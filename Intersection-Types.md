@@ -1,1 +1,1 @@
-The geometry library defines a number of intersection types that represent the intersection between two objects. 
+The geometry library defines a number of intersection types that represent the intersection between two objects. It makes sense to create full types for intersections because there is often quite a bit of information to capture (is the intersection empty, a point, a line segment, a ray? when did the intersection occur?). Perhaps more interestingly, intersection types nicely align the C++ concept of constructors with our geometric concept of a construction.
