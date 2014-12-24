@@ -1,0 +1,1 @@
+The geometry library defines a number of intersection types that represent the intersection between two objects. 
