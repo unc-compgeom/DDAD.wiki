@@ -55,42 +55,42 @@ The Graphical User Interface (GUI) comprises 7 components: [menubar](#menubar), 
 
 ##### Interactive Panel
 
-“Create” tab 
-open by default 
-subdivided into (1) gallery of objects & (2) a “creation method” panel
-allows user to select from gallery of geometric objects
-“creation method” panel - parameterized by the selected object type(s)
-each object can be created in different ways; these ways can overlap (eg. click inside the orthographic view to create either a point set or a polyline)
-however, some creation methods are unique to a particular object type (eg. a polytope might have a user-controlled length, width, and height)
-initially nonexistent because no geometric objects are selected to be made (user is placed in “select” mode by default)
-when the user clicks on a particular geometric object, this panel appears and each possible creation method will be listed in a drop down menu 
-as the user changes the selection in the drop down menu, additional relevant GUI elements will appear; these elements are contingent upon the selected drop down component
-eg. suppose “click in orthographic” is selected in the drop down menu, then explanatory text appears; if you change the selection to “from file,” then the explanatory text will be replaced w/ a file chooser and “generate” button
-buttons are mutually exclusive to each other (eg. can’t create a polyline & a polytope concurrently)
-buttons are also mutually exclusive to buttons on the toolbar (eg. “select”, “translate”, “rotate”) 
-“Modify” tab
-currently empty
-idea is that the user can choose “selection granularity” (eg. a polytope is composed of faces, edges, & vertices; the user should be able to select the polytope as a whole OR, once the polytope is selected, choose to select its components)
-^only featured currently planned for this tab
-will only have one element inside it: the name of the currently selected object w/ a “+” sign that can expand into a “component tree”
-“Compute” tab
-composed of (1) the name of the selected object & (2) a drop down menu of potentially executable algorithms for the selection
-Idea— the list of algorithms will follow the same protocol that the drop down menu from the “Create” tab follows (eg. parameters or predicates are contingent upon the selected algorithm)
-once the user is satisfied w/ the algorithm selection & any parameters, they would like to execute the algorithm 
-for this, we provide a set of media controls; in particular, they can click on the “Run” button, which will begin algorithm execution 
-Alternative: user input is disabled when the algorithm is running — provide a list of buttons, click the button, then program runs into a state such that user can’t do anything until the algorithm is finished running (no modifying, etc.)
+* "Create" tab 
+  * open by default 
+  * subdivided into (1) gallery of objects & (2) a “creation method” panel
+  * allows user to select from gallery of geometric objects
+  * “creation method” panel - parameterized by the selected object type(s)
+  * each object can be created in different ways; these ways can overlap (eg. click inside the orthographic view to create either a point set or a polyline)
+  * however, some creation methods are unique to a particular object type (eg. a polytope might have a user-controlled length, width, and height)
+  * initially nonexistent because no geometric objects are selected to be made (user is placed in “select” mode by default)
+  * when the user clicks on a particular geometric object, this panel appears and each possible creation method will be listed in a drop down menu 
+  * as the user changes the selection in the drop down menu, additional relevant GUI elements will appear; these elements are contingent upon the selected drop down component
+  * eg. suppose “click in orthographic” is selected in the drop down menu, then explanatory text appears; if you change the selection to “from file,” then the explanatory text will be replaced w/ a file chooser and “generate” button
+  * buttons are mutually exclusive to each other (eg. can’t create a polyline & a polytope concurrently)
+  * buttons are also mutually exclusive to buttons on the toolbar (eg. “select”, “translate”, “rotate”) 
+* “Modify” tab
+  * currently empty
+  * idea is that the user can choose “selection granularity” (eg. a polytope is composed of faces, edges, & vertices; the user should be able to select the polytope as a whole OR, once the polytope is selected, choose to select its components)
+  * ^only featured currently planned for this tab
+  * will only have one element inside it: the name of the currently selected object w/ a “+” sign that can expand into a “component tree”
+* Compute tab
+  * composed of (1) the name of the selected object & (2) a drop down menu of potentially executable algorithms for the selection
+  * Idea— the list of algorithms will follow the same protocol that the drop down menu from the “Create” tab follows (eg. parameters or predicates are contingent upon the selected algorithm)
+  * once the user is satisfied w/ the algorithm selection & any parameters, they would like to execute the algorithm 
+  * for this, we provide a set of media controls; in particular, they can click on the “Run” button, which will begin algorithm execution 
+  * Alternative: user input is disabled when the algorithm is running — provide a list of buttons, click the button, then program runs into a state such that user can’t do anything until the algorithm is finished running (no modifying, etc.)
 
 ##### Status Bar
 
-provides a way of sending messages to the user
-depending on the application context, we can change the text in the status bar
-eg. when the user is creating a polyline, the application transitions through 3 different states
-user needs to click in the orthographic view to position the initial vertex; so we might simply say, “Click to place first vertex”
-second, user can either place additional vertices in the same fashion or terminate the polyline by right-clicking; the status bar should be updated to reflect the user’s options
-lastly, when the user has completed creating the polyline, we revert back to the initial status message, “Click to place first vertex”
-^^this last state doesn’t really exist b/c it just reverts back to the first state
+* provides a way of sending messages to the user
+* depending on the application context, we can change the text in the status bar
+* eg. when the user is creating a polyline, the application transitions through 3 different states
+* user needs to click in the orthographic view to position the initial vertex; so we might simply say, “Click to place first vertex”
+* second, user can either place additional vertices in the same fashion or terminate the polyline by right-clicking; the status bar should be updated to reflect the user’s options
+* lastly, when the user has completed creating the polyline, we revert back to the initial status message, “Click to place first vertex”
+* ^^this last state doesn’t really exist b/c it just reverts back to the first state
 
 ##### Console
 
-designed to provide non-developers w/ potentially useful information (eg. if someone testing the workbench executes an algorithm and something unexpected happens, the developer* can ask the tester for a print-out of the console)
-*developers already have a console inside the IDE
+* designed to provide non-developers w/ potentially useful information (eg. if someone testing the workbench executes an algorithm and something unexpected happens, the developer* can ask the tester for a print-out of the console)
+* developers already have a console inside the IDE
