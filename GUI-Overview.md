@@ -6,31 +6,13 @@ The Graphical User Interface (GUI) comprises 7 components: [menubar](#menubar), 
 
 The menubar comprises 3 high-level menus: File, Edit, and Help. It exists primarily as a scaffold for future functionality.
 
-* 3 high level menus (File, Edit, Help)
-* File 
-  * currently empty but should contain Saving and Loading files
-  * reason no functionality exists is due to the difficulty in deciding a general file format while the system            undergoes active development
-  * area for future work (see [this](https://github.com/unc-compgeom/DDAD/issues/6) issue)
-* Edit
-  * contains one element: Preferences, which is split into 3 major panels
-  * Left: list of subsections, which is parameterized by what’s selected
-    * list currently only has one item: “Grid settings” 
-  * Right: detailed view of currently selected subsection
-    * content changes based on the selection made at the Left
-    * eg. if "Grid settings" from the Left is selected, the user can select the minor & major grid colors
-  * Bottom: buttons labeled "ok" "cancel" "apply" & "default"
-    * "Default" resets any modifications made in the settings to default values
-      * _todo: investigate when/where defaults are set_
-    * "Apply" "Ok" & "Cancel" work as they normally would
-  * while there are currently many settings, the dialog sets forth a framework into which developers can add new configurations settings
-  * Settings & Defaults bring up the notion of a configuration file (eg.  .ini)
-    * _todo: elaborate on this_
-  * should also contain "Copy/Paste/Duplicate" -> currently not implemented
-* Help
-  * contains 2 elements
-    * link to user manual
-    * "About" dialog
-      * provides information about the program & links to the project webpage
+The File menu is currently empty but has an open [issue](https://github.com/unc-compgeom/DDAD/issues/6) to implement saving and loading of files. To do this, we need a mechanism for serializing and deserializing the scene, which is a major undertaking.
+
+The Edit menu contains one element, Preferences (there are issues to add [duplicating]() and [copy/paste]().) Clicking Preferences will open a dialog which is split into 3 major panels. On the left is a list of subsections. The list currently contains only Grid Settings. On the right is a detailed view of the selected subsection. This detail view is parameterized by the list on the left. Finally, the bottom contains 4 buttons: Default, Cancel, Apply, and Ok. The most interesting of these is Default, which requires the application to somehow define defaults.
+
+Settings & Defaults bring up the notion of a configuration file (e.g. .ini.) While there are currently many settings, the dialog sets forth a framework into which developers can add new configurations settings.
+
+The Help menu contains two simple elements. The first is a link to the user manual (this wiki). The second is an About dialog that provides information about the program version and a link to the project webpage.
 
 ##### Toolbar
 
@@ -66,8 +48,6 @@ The modify tab is meant to let the user choose the "selection granularity," or t
 The statusbar provides a way of sending messages to the user, depending on application context. For example, when the user is creating a polyline, the application cycles through 2 different states. First, the user needs to click in the orthographic view to position the initial vertex, so we might simply display: "Left-click in the orthographic view to place first vertex." Second, the user can either place additional vertices in the same fashion, or terminate the polyline by right-clicking; the status bar should be updated to reflect the user's options: "Left-click again to add more vertices, or right-click to terminate polyline." Finally, after the user right-clicks to terminate, we transition back to creating a new polyline, so the message should update as well.
 
 The main window defines a slot for updating the statusbar message (`void onUpdateStatusBarMsg(const QString& status)`). To trigger the handler from another QObject, you must ensure that the instance is connected to the main window, then emit an appropriate signal. For more information, see Qt's documentation on [signals and slots](http://qt-project.org/doc/qt-4.8/signalsandslots.html) and [QStatusBar](http://qt-project.org/doc/qt-4.8/qstatusbar.html).
-
-TODO: add figures
 
 ##### Console
 
