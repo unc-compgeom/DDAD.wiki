@@ -1,4 +1,4 @@
-The Graphical User Interface (GUI) comprises 7 components: [menubar](#menubar), [toolbar](#toolbar), [orthographic widget](#orthographic-widget), [perspective widget](#perspective-widget), [interactive panel](#interactive-panel), [status bar](#status-bar), and [console](#console).
+The Graphical User Interface (GUI) comprises 7 components: [menubar](#menubar), [toolbar](#toolbar), [orthographic widget](#orthographic-widget), [perspective widget](#perspective-widget), [interactive panel](#interactive-panel), [statusbar](#statusbar), and [console](#console).
 
 ![GUI Overview](http://cs.unc.edu/~freeman/DDAD/media/gui-overview.png)
 
@@ -80,9 +80,9 @@ The Graphical User Interface (GUI) comprises 7 components: [menubar](#menubar), 
   * for this, we provide a set of media controls; in particular, they can click on the “Run” button, which will begin algorithm execution 
   * Alternative: user input is disabled when the algorithm is running — provide a list of buttons, click the button, then program runs into a state such that user can’t do anything until the algorithm is finished running (no modifying, etc.)
 
-##### Status Bar
+##### Statusbar
 
-The status bar provides a way of sending messages to the user, depending on application context. For example, when the user is creating a polyline, the application cycles through 2 different states. First, the user needs to click in the orthographic view to position the initial vertex, so we might simply display: "Left-click in the orthographic view to place first vertex." Second, the user can either place additional vertices in the same fashion, or terminate the polyline by right-clicking; the status bar should be updated to reflect the user's options: "Left-click again to add more vertices, or right-click to terminate polyline." Finally, after the user right-clicks to terminate, we transition back to creating a new polyline, so the message should update as well.
+The statusbar provides a way of sending messages to the user, depending on application context. For example, when the user is creating a polyline, the application cycles through 2 different states. First, the user needs to click in the orthographic view to position the initial vertex, so we might simply display: "Left-click in the orthographic view to place first vertex." Second, the user can either place additional vertices in the same fashion, or terminate the polyline by right-clicking; the status bar should be updated to reflect the user's options: "Left-click again to add more vertices, or right-click to terminate polyline." Finally, after the user right-clicks to terminate, we transition back to creating a new polyline, so the message should update as well.
 
 TODO: how to update status bar message programmatically? add figures
 
