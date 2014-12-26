@@ -8,8 +8,7 @@ The Graphical User Interface (GUI) comprises 7 components: [menubar](#menubar), 
 * File 
   * currently empty but should contain Saving and Loading files
   * reason no functionality exists is due to the difficulty in deciding a general file format while the system            undergoes active development
-  * area for future work
-  * _todo: add issue_
+  * area for future work (see [this](https://github.com/unc-compgeom/DDAD/issues/6) issue)
 * Edit
   * contains one element: Preferences, which is split into 3 major panels
   * Left: list of subsections, which is parameterized by what’s selected
