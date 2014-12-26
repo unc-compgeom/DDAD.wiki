@@ -1,4 +1,4 @@
-The Graphical User Interface (GUI) is comprised of 7 components: [menubar](#menubar), [toolbar](#toolbar), [orthographic widget](#orthographic-widget), [perspective widget](#perspective-widget), [interactive panel](#interactive-panel), [status bar](#status-bar), and [console](#console).
+The Graphical User Interface (GUI) comprises 7 components: [menubar](#menubar), [toolbar](#toolbar), [orthographic widget](#orthographic-widget), [perspective widget](#perspective-widget), [interactive panel](#interactive-panel), [status bar](#status-bar), and [console](#console).
 
 ![GUI Overview](http://cs.unc.edu/~freeman/DDAD/media/gui-overview.png)
 
@@ -20,31 +20,31 @@ The Graphical User Interface (GUI) is comprised of 7 components: [menubar](#menu
   * Bottom: buttons labeled "ok" "cancel" "apply" & "default"
     * "Default" resets any modifications made in the settings to default values
       * _todo: investigate when/where defaults are set_
-    * “Apply” “Ok” & “Cancel” work as they normally would
-while there are currently many settings, the dialog sets forth a framework into which developers can add new configurations settings
-Settings & Defaults bring up the notion of a configuration file (eg.  .ini)
-^^To Do — elaborate on this
-should also contain “Copy/Paste” —> currently not implemented
-Help
-contains 2 elements
-link to user manual
-“About” dialog
-provides information about the program & links to the project webpage
+    * "Apply" "Ok" & "Cancel" work as they normally would
+  * while there are currently many settings, the dialog sets forth a framework into which developers can add new configurations settings
+  * Settings & Defaults bring up the notion of a configuration file (eg.  .ini)
+    * _todo: elaborate on this_
+  * should also contain "Copy/Paste/Duplicate" -> currently not implemented
+* Help
+  * contains 2 elements
+    * link to user manual
+    * "About" dialog
+      * provides information about the program & links to the project webpage
 
 ##### Toolbar
 
-consists of 4 elements 
-3 buttons control input mode (Select, Translate, Rotate)
-these buttons are mutually exclusive
-clicking on any of these buttons “unchecks” any creation buttons that may have been selected
-“Select” mode currently works in a mutually exclusive fashion
-when in this mode, the user can only select one object in the scene b/c if the user could select multiple objects,  the # of states the program can be in increases 
-eg. the “algorithms” menu in the “compute” tab would need to be filtered by algorithms that are applicable to combinations of different object types; however, some algorithms would make sense (eg. taking the convex hull would work for any combination of objects)
-having multiple objects selected at the same time is a new area of exploration
-if you have multiple objects selected, then the “Modify” tab also has to be reconfigured re: selection granularity
-in most CAD systems, you can hold “shift” or “ctrl” to select more objects or hold “alt” to remove objects from selection
-“Translate” and “Rotate” are planned features
-4th button concerns whether or not the user snapped to the integer grid in the orthographic widget
+* consists of 4 elements 
+  * 3 buttons control input mode (Select, Translate, Rotate)
+    * these buttons are mutually exclusive
+    * clicking on any of these buttons “unchecks” any creation buttons that may have been selected
+    * "Select" mode currently works in a mutually exclusive fashion
+    * when in this mode, the user can only select one object in the scene b/c if the user could select multiple objects,  the # of states the program can be in increases 
+    * e.g. the "algorithms" menu in the "compute" tab would need to be filtered by algorithms that are applicable to combinations of different object types; however, some algorithms would make sense (e.g. taking the convex hull would work for any combination of objects)
+    * having multiple objects selected at the same time is a new area of exploration
+    * if you have multiple objects selected, then the "Modify" tab also has to be reconfigured re: selection granularity
+    * in most CAD systems, you can hold SHIFT or CTRL to select more objects or hold ALT to remove objects from selection
+  * "Translate" and "Rotate" are planned features
+* 4th button concerns whether or not the user snapped to the integer grid in the orthographic widget
 
 ##### Orthographic Widget
 
