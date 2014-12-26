@@ -1,8 +1,6 @@
-Graphical User Interface
+The Graphical User Interface (GUI) is comprised of 7 components: [menubar](#menubar), [toolbar](#toolbar), [orthographic widget](#orthographic-widget), [perspective widget](#perspective-widget), [interactive panel](#interactive-panel), [status bar](#status-bar), and [console](#console).
 
-The Graphical User Interface (GUI) is comprised of 7 components: [menubar](#Menubar), toolbar, orthographic widget, perspective widget, interactive panel, status bar, and console.
-
-_todo: insert picture_
+![GUI Overview](http://cs.unc.edu/~freeman/DDAD/media/gui-overview.png)
 
 ##### Menubar
 
@@ -48,11 +46,16 @@ in most CAD systems, you can hold “shift” or “ctrl” to select more objec
 “Translate” and “Rotate” are planned features
 4th button concerns whether or not the user snapped to the integer grid in the orthographic widget
 
-PERSPECTIVE WIDGET (3D rendering w/ camera)
+##### Orthographic Widget
 
-ORTHOGRAPHIC WIDGET (grid)
+(grid)
 
-INTERACTIVE PANEL 
+##### Perspective Widget
+
+(3D rendering w/ camera)
+
+##### Interactive Panel
+
 “Create” tab 
 open by default 
 subdivided into (1) gallery of objects & (2) a “creation method” panel
@@ -78,7 +81,8 @@ once the user is satisfied w/ the algorithm selection & any parameters, they wou
 for this, we provide a set of media controls; in particular, they can click on the “Run” button, which will begin algorithm execution 
 Alternative: user input is disabled when the algorithm is running — provide a list of buttons, click the button, then program runs into a state such that user can’t do anything until the algorithm is finished running (no modifying, etc.)
 
-STATUS BAR
+##### Status Bar
+
 provides a way of sending messages to the user
 depending on the application context, we can change the text in the status bar
 eg. when the user is creating a polyline, the application transitions through 3 different states
@@ -87,6 +91,7 @@ second, user can either place additional vertices in the same fashion or termina
 lastly, when the user has completed creating the polyline, we revert back to the initial status message, “Click to place first vertex”
 ^^this last state doesn’t really exist b/c it just reverts back to the first state
 
-CONSOLE
+##### Console
+
 designed to provide non-developers w/ potentially useful information (eg. if someone testing the workbench executes an algorithm and something unexpected happens, the developer* can ask the tester for a print-out of the console)
 *developers already have a console inside the IDE
