@@ -84,7 +84,9 @@ The Graphical User Interface (GUI) comprises 7 components: [menubar](#menubar), 
 
 The statusbar provides a way of sending messages to the user, depending on application context. For example, when the user is creating a polyline, the application cycles through 2 different states. First, the user needs to click in the orthographic view to position the initial vertex, so we might simply display: "Left-click in the orthographic view to place first vertex." Second, the user can either place additional vertices in the same fashion, or terminate the polyline by right-clicking; the status bar should be updated to reflect the user's options: "Left-click again to add more vertices, or right-click to terminate polyline." Finally, after the user right-clicks to terminate, we transition back to creating a new polyline, so the message should update as well.
 
-TODO: how to update status bar message programmatically? add figures
+The main window defines a slot for updating the statusbar message (`void onUpdateStatusBarMsg(const QString& status)`). To trigger the handler from another QObject, you must ensure that the instance is connected to the main window, then emit an appropriate signal. For more information, see Qt's documentation on [signals and slots](http://qt-project.org/doc/qt-4.8/signalsandslots.html) and [QStatusBar](http://qt-project.org/doc/qt-4.8/qstatusbar.html).
+
+TODO: add figures
 
 ##### Console
 
