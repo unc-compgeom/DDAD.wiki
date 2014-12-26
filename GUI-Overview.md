@@ -10,7 +10,7 @@ The File menu is currently empty but has an open [issue](https://github.com/unc-
 
 The Edit menu contains one element, Preferences (there are issues to add [duplicating]() and [copy/paste]().) Clicking Preferences will open a dialog which is split into 3 major panels. On the left is a list of subsections. The list currently contains only Grid Settings. On the right is a detailed view of the selected subsection. This detail view is parameterized by the list on the left. Finally, the bottom contains 4 buttons: Default, Cancel, Apply, and Ok. The most interesting of these is Default, which requires the application to somehow define defaults.
 
-Settings & Defaults bring up the notion of a configuration file (e.g. .ini.) While there are currently many settings, the dialog sets forth a framework into which developers can add new configurations settings.
+Settings & Defaults bring up the notion of a configuration file (e.g. .ini.) While currently there are not many settings, the dialog sets forth a framework into which developers can add new configurations settings.
 
 The Help menu contains two simple elements. The first is a link to the user manual (this wiki). The second is an About dialog that provides information about the program version and a link to the project webpage.
 
@@ -36,12 +36,7 @@ The create tab is open by default. It initially has only a gallery of geometric 
 
 The modify tab is meant to let the user choose the "selection granularity," or the level at which operations are applied. For example, a polytope is composed of vertices, edges, and faces. Each of these, along with the whole polytope, are selectable levels of granularity. When "edges" is selected, picking operations will choose from only the object's edges, when "vertices" is selected, picking operations will choose from only the object's vertices, and so on. Most of this functionality is not yet implemented, see [this](https://github.com/unc-compgeom/DDAD/issues/7) issue for more information.
 
-* Compute tab
-  * composed of (1) the name of the selected object & (2) a drop down menu of potentially executable algorithms for the selection
-  * Idea— the list of algorithms will follow the same protocol that the drop down menu from the “Create” tab follows (eg. parameters or predicates are contingent upon the selected algorithm)
-  * once the user is satisfied w/ the algorithm selection & any parameters, they would like to execute the algorithm 
-  * for this, we provide a set of media controls; in particular, they can click on the “Run” button, which will begin algorithm execution 
-  * Alternative: user input is disabled when the algorithm is running — provide a list of buttons, click the button, then program runs into a state such that user can’t do anything until the algorithm is finished running (no modifying, etc.)
+The compute tab is composed of the name of the selected object and a drop down menu of applicable algorithms. The dropdown of algorithms follows the same logic as the creation method dropdown, meaning that as you change your selection relevant parameters will appear below. Once the user is with the algorithm selection and any parameters, they would like to execute the algorithm. For this, we provide a set of media controls. In particular, they may click the "Run" button which will begin algorithm execution. Once the algorithm is running, editing controls will be disabled.
 
 ##### Statusbar
 
