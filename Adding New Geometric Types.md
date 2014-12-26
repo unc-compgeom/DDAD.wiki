@@ -100,7 +100,7 @@ This page covers how to add new geometric types to the DDAD workbench.
   ```
 1. Implement the `Select`, `Deselect`, and `Intersect` methods so that your object can be selected in the editor. Refer to [[picking]] for more details.
 1. Add a button to the Create tab defining ways for the user to create your object. Add the button using Qt Designer by opening `workbench/forms/window_main.ui`. The button should have a human-readable name for your object and an icon representation. 
-1. Implement the `toggle` event handler for the button. Right-click on the button in Qt Designer and choose "Go to slot...". Choose "toggled(bool)". This will automatically add the appropriate member functions onto the main window class and navigate you to the implementation stub in `qt_window_main.cpp`. Below is a template:
+1. Implement the `toggle` event handler for the button. Right-click on the button in Qt Designer and choose `Go to slot...` then `toggled(bool)`. This will automatically add the appropriate member functions onto the main window class and navigate you to the implementation stub in `qt_window_main.cpp`. Below is a template:
 
   ```C++
   void MainWindow::on_create_polyline_toggled(bool checked) {
