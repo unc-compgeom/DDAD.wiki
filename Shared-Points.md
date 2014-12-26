@@ -1,4 +1,4 @@
-The visualization code makes heavy use of the STL's [shared pointer](http://en.cppreference.com/w/cpp/memory/shared_ptr). `SharedPoint` types are defined as:
+The visualization code makes heavy use of the STL's [shared pointer](http://en.cppreference.com/w/cpp/memory/shared_ptr). In particular, the geometry library defines a number of `SharedPoint` types as:
 
 ```C++
 namespace DDAD {
