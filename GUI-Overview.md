@@ -4,6 +4,8 @@ The Graphical User Interface (GUI) comprises 7 components: [menubar](#menubar), 
 
 ##### Menubar
 
+The menubar comprises 3 high-level menus: File, Edit, and Help. It exists primarily as a scaffold for future functionality.
+
 * 3 high level menus (File, Edit, Help)
 * File 
   * currently empty but should contain Saving and Loading files
