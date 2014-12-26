@@ -90,5 +90,4 @@ TODO: add figures
 
 ##### Console
 
-* designed to provide non-developers w/ potentially useful information (eg. if someone testing the workbench executes an algorithm and something unexpected happens, the developer* can ask the tester for a print-out of the console)
-* developers already have a console inside the IDE
+The console is designed to provide non-developers with useful information in case they experience unexpected (but non-terminal) behavior. By logging to the console, developers can ask these users to inspect the console to understand the application behavior. The console is not meant as a replacement of the IDE console. By default, the console is hidden from view, but may be expanded at any time.
