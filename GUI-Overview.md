@@ -82,13 +82,7 @@ The Graphical User Interface (GUI) comprises 7 components: [menubar](#menubar), 
 
 ##### Status Bar
 
-* provides a way of sending messages to the user
-* depending on the application context, we can change the text in the status bar
-* eg. when the user is creating a polyline, the application transitions through 3 different states
-* user needs to click in the orthographic view to position the initial vertex; so we might simply say, “Click to place first vertex”
-* second, user can either place additional vertices in the same fashion or terminate the polyline by right-clicking; the status bar should be updated to reflect the user’s options
-* lastly, when the user has completed creating the polyline, we revert back to the initial status message, “Click to place first vertex”
-* ^^this last state doesn’t really exist b/c it just reverts back to the first state
+The status bar provides a way of sending messages to the user, depending on application context. For example, when the user is creating a polyline, the application cycles through 2 different states. First, the user needs to click in the orthographic view to position the initial vertex, so we might simply display: "Left-click in the orthographic view to place first vertex." Second, the user can either place additional vertices in the same fashion, or terminate the polyline by right-clicking; the status bar should be updated to reflect the user's options: "Left-click again to add more vertices, or right-click to terminate polyline." Finally, after the user right-clicks to terminate, we transition back to creating a new polyline, so the message should update as well.
 
 ##### Console
 
