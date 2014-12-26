@@ -1,27 +1,28 @@
 Graphical User Interface
 
-The Graphical User Interface (GUI) is comprised of 7 components: menu bar, tool bar, orthographic widget, perspective widget, interactive panel, status bar, and console.
+The Graphical User Interface (GUI) is comprised of 7 components: [menubar](#Menubar), toolbar, orthographic widget, perspective widget, interactive panel, status bar, and console.
 
 _todo: insert picture_
 
-* Menu Bar
-  * 3 high level menus (File, Edit, Help)
-  * File 
-    * currently empty but should contain Saving and Loading files
-    * reason no functionality exists is due to the difficulty in deciding a general file format while the system            undergoes active development
-    * area for future work
-    * _todo: add issue_
-  * Edit
-    * contains one element: Preferences, which is split into 3 major panels
-    * Left: list of subsections, which is parameterized by what’s selected
-      * list currently only has one item: “Grid settings” 
-    * Right: detailed view of currently selected subsection
-      * content changes based on the selection made at the Left
-      * eg. if "Grid settings" from the Left is selected, the user can select the minor & major grid colors
-    * Bottom: buttons labeled "ok" "cancel" "apply" & "default"
-      * "Default" resets any modifications made in the settings to default values
-        * _todo: investigate when/where defaults are set_
-      * “Apply” “Ok” & “Cancel” work as they normally would
+##### Menubar
+
+* 3 high level menus (File, Edit, Help)
+* File 
+  * currently empty but should contain Saving and Loading files
+  * reason no functionality exists is due to the difficulty in deciding a general file format while the system            undergoes active development
+  * area for future work
+  * _todo: add issue_
+* Edit
+  * contains one element: Preferences, which is split into 3 major panels
+  * Left: list of subsections, which is parameterized by what’s selected
+    * list currently only has one item: “Grid settings” 
+  * Right: detailed view of currently selected subsection
+    * content changes based on the selection made at the Left
+    * eg. if "Grid settings" from the Left is selected, the user can select the minor & major grid colors
+  * Bottom: buttons labeled "ok" "cancel" "apply" & "default"
+    * "Default" resets any modifications made in the settings to default values
+      * _todo: investigate when/where defaults are set_
+    * “Apply” “Ok” & “Cancel” work as they normally would
 while there are currently many settings, the dialog sets forth a framework into which developers can add new configurations settings
 Settings & Defaults bring up the notion of a configuration file (eg.  .ini)
 ^^To Do — elaborate on this
@@ -32,7 +33,8 @@ link to user manual
 “About” dialog
 provides information about the program & links to the project webpage
 
-TOOLBAR
+##### Toolbar
+
 consists of 4 elements 
 3 buttons control input mode (Select, Translate, Rotate)
 these buttons are mutually exclusive
