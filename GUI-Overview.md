@@ -55,19 +55,10 @@ The Graphical User Interface (GUI) comprises 7 components: [menubar](#menubar), 
 
 ##### Interactive Panel
 
-* "Create" tab 
-  * open by default 
-  * subdivided into (1) gallery of objects & (2) a “creation method” panel
-  * allows user to select from gallery of geometric objects
-  * “creation method” panel - parameterized by the selected object type(s)
-  * each object can be created in different ways; these ways can overlap (eg. click inside the orthographic view to create either a point set or a polyline)
-  * however, some creation methods are unique to a particular object type (eg. a polytope might have a user-controlled length, width, and height)
-  * initially nonexistent because no geometric objects are selected to be made (user is placed in “select” mode by default)
-  * when the user clicks on a particular geometric object, this panel appears and each possible creation method will be listed in a drop down menu 
-  * as the user changes the selection in the drop down menu, additional relevant GUI elements will appear; these elements are contingent upon the selected drop down component
-  * eg. suppose “click in orthographic” is selected in the drop down menu, then explanatory text appears; if you change the selection to “from file,” then the explanatory text will be replaced w/ a file chooser and “generate” button
-  * buttons are mutually exclusive to each other (eg. can’t create a polyline & a polytope concurrently)
-  * buttons are also mutually exclusive to buttons on the toolbar (eg. “select”, “translate”, “rotate”) 
+The interactive panel comprises three tabs: Create, Modify, and Compute.
+
+The create tab is open by default. It initially has only a gallery of geometric objects. The buttons in the gallery are mutually exclusive with one another and with the input mode buttons in the [toolbar](#toolbar). Once the user selects one of the geometric objects, an additional "Creation Method" panel will appear with additional options. The options are parameterized by the selected object type; often these methods will overlap (e.g. clicking inside the orthographic view to create a point set or polyline), but may be unique (e.g. a polytope may have a user-defined length, width, and height). Each method will be listed in a dropdown menu at the top of the panel. As the user changes between methods, method-specific controls will appear below the dropdown. For example, when "Click" is selected, explanatory text appears; if you change the selection to "File," then the explanatory text will be replaced with a file chooser and "Generate" button.
+
 * “Modify” tab
   * currently empty
   * idea is that the user can choose “selection granularity” (eg. a polytope is composed of faces, edges, & vertices; the user should be able to select the polytope as a whole OR, once the polytope is selected, choose to select its components)
