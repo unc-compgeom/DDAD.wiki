@@ -61,11 +61,6 @@ The create tab is open by default. It initially has only a gallery of geometric 
 
 The modify tab is meant to let the user choose the "selection granularity," or the level at which operations are applied. For example, a polytope is composed of vertices, edges, and faces. Each of these, along with the whole polytope, are selectable levels of granularity. When "edges" is selected, picking operations will choose from only the object's edges, when "vertices" is selected, picking operations will choose from only the object's vertices, and so on. Most of this functionality is not yet implemented, see [this](https://github.com/unc-compgeom/DDAD/issues/7) issue for more information.
 
-* “Modify” tab
-  * currently empty
-  * idea is that the user can choose “selection granularity” (eg. a polytope is composed of faces, edges, & vertices; the user should be able to select the polytope as a whole OR, once the polytope is selected, choose to select its components)
-  * ^only featured currently planned for this tab
-  * will only have one element inside it: the name of the currently selected object w/ a “+” sign that can expand into a “component tree”
 * Compute tab
   * composed of (1) the name of the selected object & (2) a drop down menu of potentially executable algorithms for the selection
   * Idea— the list of algorithms will follow the same protocol that the drop down menu from the “Create” tab follows (eg. parameters or predicates are contingent upon the selected algorithm)
