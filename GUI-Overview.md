@@ -32,18 +32,9 @@ The Graphical User Interface (GUI) comprises 7 components: [menubar](#menubar), 
 
 ##### Toolbar
 
-* consists of 4 elements 
-  * 3 buttons control input mode (Select, Translate, Rotate)
-    * these buttons are mutually exclusive
-    * clicking on any of these buttons “unchecks” any creation buttons that may have been selected
-    * "Select" mode currently works in a mutually exclusive fashion
-    * when in this mode, the user can only select one object in the scene b/c if the user could select multiple objects,  the # of states the program can be in increases 
-    * e.g. the "algorithms" menu in the "compute" tab would need to be filtered by algorithms that are applicable to combinations of different object types; however, some algorithms would make sense (e.g. taking the convex hull would work for any combination of objects)
-    * having multiple objects selected at the same time is a new area of exploration
-    * if you have multiple objects selected, then the "Modify" tab also has to be reconfigured re: selection granularity
-    * in most CAD systems, you can hold SHIFT or CTRL to select more objects or hold ALT to remove objects from selection
-  * "Translate" and "Rotate" are planned features
-* 4th button concerns whether or not the user snapped to the integer grid in the orthographic widget
+The toolbar comprises 4 elements: 3 buttons to control input mode (Select, Translate, and Rotate), and 1 button to toggle [[snapping to grid|integer-grid-and-snapping]]. 
+
+The three input mode buttons are mutually exclusive with one another and with the creation buttons in the [interactive panel](#interactive-panel). The select mode is initially activated and allows the user to [[pick|picking]] one object at a time via left-clicking in the [orthographic](#orthographic-widget) and [perspective](#perspective-widget) views. See [this](https://github.com/unc-compgeom/DDAD/issues/8) issue for plans to allow for multiple-object selection. [Translate](https://github.com/unc-compgeom/DDAD/issues/10) and [rotate](https://github.com/unc-compgeom/DDAD/issues/9) modes are also slated for future development.
 
 ##### Orthographic Widget
 
