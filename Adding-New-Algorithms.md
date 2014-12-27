@@ -1,0 +1,1 @@
+Typically most of the work of adding new algorithms will be covered by implementing the input and output data types upon which they operate. Algorithms should be implemented as free functions. 
