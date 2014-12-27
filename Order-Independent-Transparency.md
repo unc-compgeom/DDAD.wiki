@@ -8,6 +8,8 @@ There are a number of techniques to achieve _order-independent transparency_ (OI
 manufacturers are moving toward providing special hardware to solve OIT quickly for real-time rendering
 applications.
 
+OIT techniques may be categorized into exact and approximate methods. The ground truth is the industry-accepted OVER operator. Examples of approximate techniques include McGuire's [weighted, blended OIT](http://jcgt.org/published/0002/02/09/).
+
 ##### Our Solution
 
 The workbench does not currently have a full implementation of OIT available (see [this](../issues/4) issue.) However, the main framework is in place. Most OIT techniques require a separation between opaque and transparent geometry. The visual interface supports transparent materials, and when we generate vertex buffers to send to OpenGL for rendering, opaque and transparent vertices are segregated into different buffers. This means that it is easy to render opaque objects before transparent ones.
