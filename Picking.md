@@ -1,3 +1,5 @@
+![No, not this kind of picking](http://cs.unc.edu/~freeman/DDAD/media/picking.png)
+
 ##### The Problem
 
 Picking is the process of selecting the foremost object in a view that lies under a user's mouse click. In our case, we are given an input mouse click from either the orthographic or perspective views, and must choose from among the [[scene objects]]. 
