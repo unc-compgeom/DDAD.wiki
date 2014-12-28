@@ -11,7 +11,9 @@ This guide makes no assumptions about what is already installed. We could use an
 
 ##### Test Setup
 
-Use VMWare in order to test whether each zip file you make will run on a clean install of Windows 7 x64 Home Premium.
+In order to properly test whether your deployment will work as expected, it is advisable to simulate the target user's machine and attempt to follow the installation directions listed below. In particular, since we assume a blank-slate installation, using VMWare to create a clean install of Windows 7 x64 Home Premium is an easy way to verify the build and instructions. 
+
+Outside of advanced user analysis, assuming a blank slate install is about the best we can do. In practice, users will have a variety of other software installed that may cause conflicts with the software required to run the workbench. These sorts of problems should be logged and documented.
 
 ##### Create the Zip
 
