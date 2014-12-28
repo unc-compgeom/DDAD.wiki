@@ -1,4 +1,4 @@
-Windows users should perform 4 steps to use the DDAD Workbench.
+Deploying refers to the process of bundling together the workbench executable with its dependencies for download by non-developers. Windows users should perform 4 steps to use the DDAD Workbench.
 
 1. Install the MSVC redistributable package.
 1. Download a zip file from the website.
