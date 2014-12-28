@@ -1,0 +1,7 @@
+The renderer is responsible for holding onto shared vertex buffers. The workbench defines a number of classes that in concert with Qt's OpenGL abstraction layer allows programmers to write code at a higher level. The orthographic view and perspective widget are both QGLWidget, which is as of Qt5.4 deprecated in favor of QOpenGLWidget. Each QGLWidget in Qt is assigned it's own OpenGL context and may share part of that context with other widgets. We have the ortho and perspective widgets set up to share context (insert snippet). It is important to differentiate between what is and is not shared. In particular, shader programs and vertex array objects are NOT shared between contexts. However, vertex buffer objects are shared. 
+
+Frames per second is calculated using a 10-second running average (insert snippet).
+
+It is important that the visual event system is careful to not corrupt VBOs. They should use Qt's signal and slot mechanism to achieve thread-safety. See [[multithreading]]. 
+
+Vertex buffer objects are created for each combination of lighting and coverage type. Coverage refers to the level of transparency of a surface. We have several lighting shaders including unlit, flat, and phong lighting. Surfaces may be either opaque or translucent. The VBO's were architected this way for the purposes of eventually implementing [[Order Independent Transparency]].
