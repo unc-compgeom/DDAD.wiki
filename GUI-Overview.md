@@ -22,11 +22,13 @@ The three input mode buttons are mutually exclusive with one another and with th
 
 ##### Orthographic Widget
 
-(grid)
+The orthographic widget allows users to precisely create and manipulate objects against the backdrop of an integer grid. The integer grid has minor and major grid lines. Minor lines are drawn in a lighter color. Major lines occur after a certain number of minor lines - the default is 8. 
+
+Users are able to zoom in and out and pan around the grid. As the user zooms out, the grid adapts so that the lines are not drawn too close together. At the highest zoom level, minor lines are drawn 1 unit apart. After the user zooms out a ways, the grid adapts to draw minor lines 8 units apart. After more zooming, the grid adapts to draw minor lines 64 units apart, and so on.
 
 ##### Perspective Widget
 
-(3D rendering w/ camera)
+The perspective widget allows the user to control a 3D perspective camera that renders the current scene. Users may change the camera's orientation and move forward, backward, laterally, up, and down.
 
 ##### Interactive Panel
 
